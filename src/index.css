@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  background-image: url(assets/Gemini_Generated_Image_per4usper4usper4.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.nav-bar {
+  background-color: rgb(46, 115, 138);
+  padding: 10px;
+  display: flex;
+  gap: 20px;
+  justify-content: right;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+.text-area {
+  width: 250px;
+  height: 250px;
+  max-width: 250px;
+  max-height: 250px;
+  min-width: 250px;
+  min-height: 250px;
+}
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(16px, 4vw, 80px);
+  min-height: calc(100vh - 44px);
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.clock {
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  width: 270px;
+  height: 276px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+.task-manager {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  width: 270px;
+  height: 276px;
+  padding: 12px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-sizing: border-box;
+}
+.input {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.input-text {
+  border-radius: 5px;
+  border: 0;
+}
+ul {
+  margin: 12px 0 0 0;
+  padding: 0 4px 0 4px;
+  list-style: none;
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+ul:empty {
+  display: none;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 10px;
+  color: white;
+}
+textarea {
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 12px;
+  scrollbar-width: none;
+}
+textarea::placeholder {
+  color: white;
+}
+textarea:focus {
+  outline-color: rgb(46, 115, 138);
+}
+button {
+  border-radius: 5px;
+  border: 0;
+  height: 25px;
+  background-color: rgb(46, 115, 138);
+  color: white;
+}
+@media (max-width: 768px) {
+  .content {
+    position: static; /* Ibinabalik sa normal flow para ma-scroll nang buo */
+    transform: none; /* Tinatanggal ang center-offset na nagpuputol sa taas/ibaba */
+    flex-direction: column;
+    align-items: center; /* Naka-center nang maayos ang clock, task-manager, at textarea */
+    gap: 24px; /* Mas sakto ang espasyo sa phone kaysa 50px */
+    padding: 20px 16px 40px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
